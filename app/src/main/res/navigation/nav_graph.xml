@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.stockmaster.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.stockmaster.ui.login.RegisterFragment"
+        android:label="Registro"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.stockmaster.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/inventoryFragment"
+        android:name="com.stockmaster.ui.inventory.InventoryFragment"
+        android:label="Inventario"
+        tools:layout="@layout/fragment_inventory">
+        <action
+            android:id="@+id/action_inventory_to_itemForm"
+            app:destination="@id/itemFormFragment" />
+        <action
+            android:id="@+id/action_inventory_to_itemDetail"
+            app:destination="@id/itemDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.stockmaster.ui.reports.ReportsFragment"
+        android:label="Reportes"
+        tools:layout="@layout/fragment_reports" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.stockmaster.ui.profile.ProfileFragment"
+        android:label="Perfil"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_editProfile"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profile_to_security"
+            app:destination="@id/securityFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.stockmaster.ui.profile.EditProfileFragment"
+        android:label="Editar Perfil"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment
+        android:id="@+id/securityFragment"
+        android:name="com.stockmaster.ui.profile.SecurityFragment"
+        android:label="Seguridad"
+        tools:layout="@layout/fragment_security" />
+
+    <fragment
+        android:id="@+id/itemDetailFragment"
+        android:name="com.stockmaster.ui.inventory.ItemDetailFragment"
+        android:label="Detalle de Item">
+        <action
+            android:id="@+id/action_itemDetail_to_itemForm"
+            app:destination="@id/itemFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/itemFormFragment"
+        android:name="com.stockmaster.ui.inventory.ItemFormFragment"
+        android:label="Formulario" />
+
+</navigation>

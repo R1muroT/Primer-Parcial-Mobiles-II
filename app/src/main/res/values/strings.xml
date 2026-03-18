@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">StockMaster</string>
+    <string name="inventory_title">Inventario</string>
+    <string name="products_loaded">Productos cargados</string>
+    <string name="search_hint">Buscar producto...</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_in_stock">En stock</string>
+    <string name="filter_low_stock">Stock bajo</string>
+    <string name="filter_out_of_stock">Agotado</string>
+    <string name="add_item_desc">Agregar</string>
+    <string name="no_account_register">¿No tienes cuenta? Regístrate aquí</string>
+</resources>
